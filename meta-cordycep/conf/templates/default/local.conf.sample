@@ -5,7 +5,7 @@
 # ---------------------------------------------------------------
 
 MACHINE ?= "raspberrypi5"
-DISTRO ?= "poky"
+DISTRO ?= "cordycep"
 
 PACKAGE_CLASSES ?= "package_ipk"
 
